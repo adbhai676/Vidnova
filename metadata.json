@@ -1,0 +1,6 @@
+{
+  "name": "VidNova",
+  "description": "A next-generation universal video and audio downloader with an ultra-modern UI, lightning-fast performance, and support for multiple social media platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
